@@ -2,13 +2,21 @@
 
 ### 2nd-year CSE @ BML Munjal University | Quantum computing (Qiskit, IBM Quantum) + ML | SIH 2025 Grand Finale finalist
 
-- 🔭 I'm currently working on **Satellite Super Resolution**
+Research interests: quantum error correction, quantum image representation (FRQI), deep learning for satellite imagery.
 
-- 🌱 I'm currently learning **Machine Learning and Rust**
+Selected work
 
-- 👯 I'm looking to collaborate on **open source projects**
+-  Quantum-Error-Correction — 3/5/7-qubit repetition-code experiments in Qiskit Aer and on IBM Quantum hardware, with syndrome decoding and noise analysis. (Quantum Computing course final project.)
 
-- 📫 How to reach me **mukulkukreja009@gmail.com**
+-  Satellite super-resolution — deep-learning super-resolution mapping from medium-resolution satellite imagery (SIH problem statement 26142).
+
+-  SIH-2025 / CivicReport — Smart India Hackathon 2025 Grand Finale finalist; full-stack civic issue reporting platform. My role: Frontend Development.
+
+-  StockPie — Indian stock-market simulator (Node.js, MongoDB, Yahoo Finance quotes).
+
+Coursework: Quantum Computing, Linear Algebra, Probability, DSA, Digital Logic, Java, Web Development, Data Analytics.
+
+Tools: Python, Qiskit, NumPy, pandas, scikit-learn, Java, JavaScript, Git.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
